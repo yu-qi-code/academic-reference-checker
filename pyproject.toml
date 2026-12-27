@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "academic-reference-checker"
+version = "0.1.0"
+description = "Review bibliographies offline for conflicting titles, malformed DOI strings and duplicate records."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+refcheck = "refcheck:main"
+
+[tool.setuptools]
+py-modules = ["refcheck"]
